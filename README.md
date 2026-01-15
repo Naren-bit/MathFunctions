@@ -41,7 +41,7 @@ A beautiful React application for mathematical calculations featuring **Factoria
 
 1. Clone the repository:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Naren-bit/MathFunctions.git
 cd EXP1
 ```
 
